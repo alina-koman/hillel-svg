@@ -1,0 +1,20 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.rect-gold{
+    transition: fill 0.3s ease, stroke 0.3s ease;
+}
+
+.rect-gold:hover{
+    fill: #007bff;
+    stroke: #ccc;
+    stroke-width: 5px;
+}
